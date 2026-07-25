@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#C9184A">
+<title>selamat Ulang Tahun, Sayang 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Dekorasi hati mengambang di latar belakang, diisi otomatis oleh script.js -->
+<div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+<main class="app" id="app">
+
+  <!-- Halaman 1/10: Sampul -->
+  <section class="page active" data-index="0">
+    <div class="cover__content">
+      <span class="cover__emoji">🎁</span>
+      <h1 class="cover__title">selamat Ulang Tahun,<br><span class="nama-pasangan">Sayang</span></h1>
+      <p class="cover__subtitle">ada sepuluh halaman kecil buat kamu di sini.~</p>
+      <button type="button" class="btn btn--primary" id="bukaBtn">buka Kado nya sayang 🎁</button>
+    </div>
+  </section>
+
+  <!-- Halaman 2/10 -->
+  <section class="page" data-index="1">
+    <div class="card">
+      <div class="photo-frame tilt-left">
+        <img src="images/foto1.jpg" alt="Foto kenangan 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto1.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #1</span>
+      <p class="card__message">di hari spesial ini, aku cuma mau bilang satu hal dulu, makasih ya, udah lahir ke dunia. Dari semua kemungkinan yang ada, semesta memilih buat mempertemukan kita — dan itu salah satu hal terbaik yang pernah terjadi dalam hidupku.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 3/10 -->
+  <section class="page" data-index="2">
+    <div class="card">
+      <div class="photo-frame tilt-right">
+        <img src="images/foto2.jpg" alt="Foto kenangan 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">taruh foto2.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #2</span>
+      <p class="card__message">ga kerasa udah sejauh ini kita jalani bareng. tiap momen, sekecil apa pun, jadi cerita yang aku syukuri satu per satu. semoga umur baru ini jadi awal dari banyak kebahagiaan baru buat kamu.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 4/10 -->
+  <section class="page" data-index="3">
+    <div class="card">
+      <div class="photo-frame tilt-left">
+        <img src="images/foto3.jpg" alt="Foto kenangan 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto3.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #3</span>
+      <p class="card__message">kesabaran kamu, cara kamu peduli sama orang-orang di sekitar, usaha kamu buat terus jadi lebih baik — semua itu bikin aku makin sayang tiap harinya. Kamu orang yang luar biasa, semoga kamu juga menyadarinya.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 5/10 -->
+  <section class="page" data-index="4">
+    <div class="card">
+      <div class="photo-frame tilt-right">
+        <img src="images/foto4.jpg" alt="Foto kenangan 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">taruh foto4.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">Kenangan #4</span>
+      <p class="card__message">Setiap kali inget momen-momen kita, aku suka senyum sendiri tanpa sadar. Dari yang paling sederhana sampai yang paling berkesan, semuanya aku simpan baik-baik sebagai bagian dari cerita kita.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 6/10 -->
+  <section class="page" data-index="5">
+    <div class="card">
+      <div class="photo-frame tilt-left">
+        <img src="images/foto5.jpg" alt="Foto kenangan 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto5.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">Kenangan #5</span>
+      <p class="card__message">Makasih udah selalu ada, bahkan di hari-hari yang berat sekalipun. Kamu jadi tempat aku pulang, tempat aku merasa aman buat jadi diri sendiri. Semoga kebaikan yang kamu kasih selalu balik ke kamu, berkali lipat.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 7/10 -->
+  <section class="page" data-index="6">
+    <div class="card">
+      <div class="photo-frame tilt-right">
+        <img src="images/foto6.jpg" alt="Foto kenangan 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto6.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #6</span>
+      <p class="card__message">kamu punya cara sendiri buat bikin hari biasa jadi terasa nggak biasa. Tawa kita, becandaan receh yang cuma kita yang ngerti — hal-hal kecil itu ternyata berarti besar buat aku.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 8/10 -->
+  <section class="page" data-index="7">
+    <div class="card">
+      <div class="photo-frame tilt-left">
+        <img src="images/foto7.jpg" alt="Foto kenangan 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto7.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #7</span>
+      <p class="card__message">semoga di umur yang baru ini, mimpi-mimpi kamu perlahan jadi kenyataan, satu per satu. Dan semoga aku masih dikasih kesempatan buat ada di setiap langkahnya, mendampingi kamu.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 9/10 -->
+  <section class="page" data-index="8">
+    <div class="card">
+      <div class="photo-frame tilt-right">
+        <img src="images/foto8.jpg" alt="Foto kenangan 8" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder">
+          <span class="photo-placeholder__icon">📷</span>
+          <span class="photo-placeholder__text">Taruh foto8.jpg di folder images/</span>
+        </div>
+      </div>
+      <span class="card__label">kenangan #8</span>
+      <p class="card__message">makasih udah jadi kamu — yang tulus, yang selalu berusaha, yang berhasil bikin aku jatuh cinta berkali-kali tanpa capek. Selamat ulang tahun. Aku sayang kamu, lebih dari yang bisa aku ungkapkan lewat kata-kata.</p>
+    </div>
+  </section>
+
+  <!-- Halaman 10/10: Penutup -->
+  <section class="page" data-index="9">
+    <div class="cover__content">
+      <span class="cover__emoji">🤍</span>
+      <h2 class="cover__title">sekian dulu<br>cerita kecil ini...</h2>
+      <p class="cover__subtitle">tapi cerita kita? masih panjang, dan aku nggak sabar buat terus ngelewatinnya bareng kamu.<br><br>Selamat ulang tahun, <span class="nama-pasangan">fariella</span>. adit sayang kamu, hari ini dan selamanya.</p>
+      <button type="button" class="btn btn--outline" id="ulangBtn">lihat Lagi dari Awal ↻</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Navigasi -->
+<nav class="nav-controls" id="navControls" aria-label="Navigasi halaman">
+  <button type="button" class="nav-btn" id="prevBtn" aria-label="Halaman sebelumnya">‹</button>
+  <div class="dots" id="dotsContainer"></div>
+  <button type="button" class="nav-btn" id="nextBtn" aria-label="Halaman berikutnya">›</button>
+</nav>
+<div class="page-counter" id="pageCounter">1 / 10</div>
+
+<script src="script.js"></script>
+</body>
+</html>
